@@ -9,6 +9,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana en verde; tu proyecto de la semana 31 en
 `main`; la imagen reconstruida con el EntryPoint (Paso 0 del ejercicio 01).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Desde la semana 14 tu registro tiene `registerWithPermit`: un alta pagada con 30 puntos, con un

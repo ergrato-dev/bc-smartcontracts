@@ -9,6 +9,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana en verde; tu proyecto de la semana 32 en
 `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Hasta ahora todo tu protocolo vive en una cadena. En una L2 cada alta cuesta mucho menos gas en

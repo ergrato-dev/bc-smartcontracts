@@ -7,6 +7,12 @@
 **Duración estimada**: 4 h
 **Prerrequisitos**: los tres ejercicios de esta semana; tu `week-16/` en `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Hasta la semana 16, tu protocolo solo se usaba desde la terminal. Ahora que tiene una dirección

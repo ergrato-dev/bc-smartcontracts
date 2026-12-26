@@ -10,6 +10,12 @@
 pruebas en un perfil propio del navegador, con la red de anvil y la cuenta 1
 ([teoría 03](../1-teoria/03-conectar-la-wallet.md#preparar-una-wallet-para-anvil)).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 En la semana 17, la página firmaba con una cuenta desbloqueada de anvil: en Sepolia solo podía

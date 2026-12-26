@@ -8,6 +8,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana en verde; tu proyecto de la semana 18 en
 `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Tu dApp de la semana 18 sabe enseñar los recursos de la cuenta conectada, porque el contrato

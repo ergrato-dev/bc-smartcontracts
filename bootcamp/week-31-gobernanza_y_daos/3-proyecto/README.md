@@ -9,6 +9,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana en verde; tu proyecto de la semana 30 en
 `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Tu registro tiene un administrador con `DEFAULT_ADMIN_ROLE`: actualiza el código, cambia el hook y

@@ -8,6 +8,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana terminados y tu proyecto de la
 semana 14 en `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Hasta la semana 14, corregir un fallo del registro exigía desplegar otro y pedir a todos que

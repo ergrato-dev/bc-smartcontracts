@@ -9,6 +9,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana terminados, tu proyecto de la semana 15 en
 `main` y una cuenta `sepolia-dev` en un keystore montado fuera del contenedor (teoría 02).
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 En la semana 15 desplegaste el registro con cinco comandos en un orden que no admitía errores.

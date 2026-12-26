@@ -9,6 +9,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana terminados y tu proyecto de la
 semana 08 en `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Capa que se añade y por qué ahora
 
 Tu registro tiene 44 tests y `forge coverage` le da 100 % en líneas, instrucciones, ramas y
